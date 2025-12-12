@@ -1,0 +1,8 @@
+
+$env:DATABASE_URL="postgresql://neondb_owner:npg_eVQg5q1bWTiU@ep-square-block-agdfz4sb-pooler.c-2.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+
+
+$env:NODE_ENV="development"
+
+
+npx tsx server/index.ts
